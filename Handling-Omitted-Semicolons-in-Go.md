@@ -13,7 +13,7 @@ token insert_semi
     }
 </pre>
 
-The `<tokens-before-optional-semi>` pattern can reference the various token patterns by name, which is a nice aspect of this. The reason I say **relativel** self-contained above is that one must also exclude the keywords from the list. Here is an example of how to do it in a fictional language called Tiny Imperative Language (TIL).
+The `<tokens-before-optional-semi>` pattern can reference the various token patterns by name, which is a nice aspect of this. The reason I say **relatively** self-contained above is that one must also exclude the keywords from the list. Here is an example of how to do it in a fictional language called Tiny Imperative Language (TIL).
 
 Note that in this case, we are inserting the semi as text. We could also insert it as a token with a zero-length string text if we didn't want to disturb the unparsed text.
 
